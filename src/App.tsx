@@ -177,7 +177,7 @@ export function App() {
               </div>
               <dl className="m-0 grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-4">
                 {([['8', t.kpiReleases, t.kpiReleasesSub, 'var(--blue2)'], ['2×', t.kpiSync, t.kpiSyncSub, 'var(--green)'],
-                  ['10', t.kpiSips, t.kpiSipsSub, 'var(--gold)'], ['2', t.kpiTools, t.kpiToolsSub, 'var(--blue3)']] as const).map(([n, label, sub, c]) => (
+                  ['10', t.kpiSips, t.kpiSipsSub, 'var(--gold)'], ['3', t.kpiTools, t.kpiToolsSub, 'var(--blue3)']] as const).map(([n, label, sub, c]) => (
                   <div key={label} className="flex flex-col">
                     <dd className="display order-first m-0 text-[30px] font-bold leading-none" style={{ color: c }}>{n}</dd>
                     <dt className="mt-2 text-[15px] font-semibold leading-tight">{label}</dt>

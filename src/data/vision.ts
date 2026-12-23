@@ -109,23 +109,23 @@ export const FEATURES: L[] = [
 ]
 
 export const LEVER_TITLE: L = {
-  de: 'Der Hebel: Bauen ohne Blockchain-Studium',
-  en: 'The lever: building without a blockchain degree',
-  'pt-BR': 'A alavanca: construir sem diploma em blockchain',
-  ru: 'Рычаг: создавать без глубоких знаний блокчейна',
-  uk: 'Важіль: створювати без глибоких знань блокчейну',
-  fr: 'Le levier : construire sans être expert en blockchain',
-  es: 'La palanca: construir sin ser experto en blockchain',
+  de: 'Der Hebel: Bauen im KI-Zeitalter',
+  en: 'The lever: building in the age of AI',
+  'pt-BR': 'A alavanca: construir na era da IA',
+  ru: 'Рычаг: создавать в эпоху ИИ',
+  uk: 'Важіль: створювати в епоху ШІ',
+  fr: 'Le levier : construire à l’ère de l’IA',
+  es: 'La palanca: construir en la era de la IA',
 }
 
 export const LEVER_TEXT: L = {
-  de: 'Im KI-Zeitalter braucht niemand mehr tiefes Blockchain-Wissen, um etwas für Signum zu bauen. Wir sehen schon jetzt, dass Menschen anfangen zu bauen, die keine reinen Engineers sind. Diese Werkzeuge sind das Fundament für alles Weitere.',
-  en: 'In the age of AI, nobody needs deep blockchain knowledge anymore to build something for Signum. We already see people who are not engineers by trade starting to build. These tools are the foundation for everything that follows.',
-  'pt-BR': 'Na era da IA, ninguém precisa mais de conhecimento profundo de blockchain para construir algo para a Signum. Já vemos pessoas que não são engenheiros de profissão começando a construir. Estas ferramentas são a base para tudo o que vem depois.',
-  ru: 'В эпоху ИИ больше не нужно глубоко разбираться в блокчейне, чтобы создать что-то для Signum. Мы уже видим, как начинают строить люди, которые не являются инженерами. Эти инструменты — фундамент для всего дальнейшего.',
-  uk: 'В епоху ШІ більше не потрібно глибоко розумітися на блокчейні, щоб створити щось для Signum. Ми вже бачимо, як починають будувати люди, які не є інженерами. Ці інструменти — фундамент для всього подальшого.',
-  fr: 'À l’ère de l’IA, plus besoin de connaissances poussées en blockchain pour construire quelque chose sur Signum. Nous voyons déjà des personnes qui ne sont pas ingénieurs de métier se lancer. Ces outils sont la base de tout ce qui suit.',
-  es: 'En la era de la IA ya nadie necesita conocimientos profundos de blockchain para construir algo para Signum. Ya vemos a personas que no son ingenieras de profesión empezar a construir. Estas herramientas son la base de todo lo que viene.',
+  de: 'KI verändert, wer für eine Blockchain bauen kann. Niemand braucht mehr tiefes Blockchain-Wissen, um eine Idee für Signum umzusetzen: KI-Agenten schreiben, prüfen und testen Smart Contracts mit, und wir sehen schon jetzt Menschen bauen, die keine reinen Engineers sind. 2026 hat auch die Kehrseite gezeigt, als ein Angreifer im Mai KI für einen Exploit nutzte. Deshalb setzen unsere Werkzeuge auf sichere Entwicklung. Sie sind das Fundament für alles Weitere.',
+  en: 'AI is changing who can build for a blockchain. Nobody needs deep blockchain knowledge anymore to turn an idea for Signum into reality: AI agents help write, review and test smart contracts, and we already see people building who are not engineers by trade. 2026 also showed the flip side, when an attacker used AI for an exploit in May. That is why our tools focus on secure development. They are the foundation for everything that follows.',
+  'pt-BR': 'A IA está mudando quem pode construir para uma blockchain. Ninguém precisa mais de conhecimento profundo de blockchain para tirar uma ideia para a Signum do papel: agentes de IA ajudam a escrever, revisar e testar smart contracts, e já vemos pessoas construindo sem serem engenheiras de profissão. 2026 também mostrou o outro lado, quando em maio um atacante usou IA para um exploit. Por isso nossas ferramentas apostam no desenvolvimento seguro. Elas são a base para tudo o que vem depois.',
+  ru: 'ИИ меняет то, кто может создавать для блокчейна. Чтобы воплотить идею на Signum, больше не нужно глубоко разбираться в блокчейне: ИИ-агенты помогают писать, проверять и тестировать смарт-контракты, и уже сейчас строить начинают люди, которые не являются инженерами. 2026 год показал и обратную сторону: в мае злоумышленник использовал ИИ для эксплойта. Поэтому наши инструменты делают ставку на безопасную разработку. Они — фундамент для всего дальнейшего.',
+  uk: 'ШІ змінює те, хто може створювати для блокчейну. Щоб утілити ідею на Signum, більше не потрібно глибоко розумітися на блокчейні: ШІ-агенти допомагають писати, перевіряти й тестувати смартконтракти, і вже зараз будувати починають люди, які не є інженерами. 2026 рік показав і зворотний бік: у травні зловмисник використав ШІ для експлойту. Тому наші інструменти роблять ставку на безпечну розробку. Вони — фундамент для всього подальшого.',
+  fr: 'L’IA change qui peut construire pour une blockchain. Plus besoin de connaissances poussées en blockchain pour concrétiser une idée sur Signum : des agents IA aident à écrire, relire et tester des smart contracts, et nous voyons déjà des personnes qui ne sont pas ingénieurs de métier se lancer. 2026 a aussi montré le revers de la médaille, quand un attaquant a utilisé l’IA pour un exploit en mai. C’est pourquoi nos outils misent sur un développement sûr. Ils sont la base de tout ce qui suit.',
+  es: 'La IA está cambiando quién puede construir para una blockchain. Ya nadie necesita conocimientos profundos de blockchain para hacer realidad una idea en Signum: los agentes de IA ayudan a escribir, revisar y probar smart contracts, y ya vemos construir a personas que no son ingenieras de profesión. 2026 también mostró la otra cara, cuando en mayo un atacante usó IA para un exploit. Por eso nuestras herramientas apuestan por el desarrollo seguro. Son la base de todo lo que viene.',
 }
 
 export const TOOLS: VisionTool[] = [
@@ -153,6 +153,19 @@ export const TOOLS: VisionTool[] = [
       uk: 'Платформа для розробки безпечних смартконтрактів. Нічого подібного такого масштабу в Signum ще не було.',
       fr: 'Une plateforme de développement pour des smart contracts sûrs. Signum n’avait encore jamais rien eu d’une telle ampleur.',
       es: 'Una plataforma de desarrollo para smart contracts seguros. Signum nunca había tenido nada de este alcance.',
+    },
+  },
+  {
+    id: 'skill', ref: 'smartc-skill',
+    title: { de: 'SmartC-Skill', en: 'SmartC skill', 'pt-BR': 'Skill de SmartC', ru: 'SmartC-скилл', uk: 'SmartC-скіл', fr: 'Skill SmartC', es: 'Skill de SmartC' },
+    text: {
+      de: 'Bringt Claude, Codex und anderen KI-Agenten SmartC bei, mit Mustern, Gas-Analyse und Tests. Zusammen mit dem Studio entsteht ein Contract im Dialog.',
+      en: 'Teaches Claude, Codex and other AI agents SmartC, with patterns, gas analysis and tests. Together with the Studio, a contract takes shape in conversation.',
+      'pt-BR': 'Ensina SmartC a Claude, Codex e outros agentes de IA, com padrões, análise de gas e testes. Junto com o Studio, um contrato nasce em conversa.',
+      ru: 'Обучает Claude, Codex и других ИИ-агентов SmartC: шаблоны, анализ газа и тесты. Вместе со Studio контракт рождается в диалоге.',
+      uk: 'Навчає Claude, Codex та інших ШІ-агентів SmartC: шаблони, аналіз газу й тести. Разом зі Studio контракт народжується в діалозі.',
+      fr: 'Apprend SmartC à Claude, Codex et d’autres agents IA, avec modèles, analyse du gas et tests. Avec le Studio, un contrat prend forme au fil de la conversation.',
+      es: 'Enseña SmartC a Claude, Codex y otros agentes de IA, con patrones, análisis de gas y pruebas. Junto con el Studio, un contrato toma forma en una conversación.',
     },
   },
   {
@@ -217,13 +230,13 @@ export const CLOSING_TITLE: L = {
 }
 
 export const CLOSING_TEXT: L = {
-  de: 'Liquidität und Aufmerksamkeit können wir nicht kaufen. Was wir können: Werkzeuge so gut machen, dass die Community Spiele und echte Business-Anwendungen baut. Jeder funktionierende Use Case wirbt besser für Signum als jedes Budget.',
-  en: 'We cannot buy liquidity or attention. What we can do is make the tools so good that the community builds games and real business applications. Every working use case promotes Signum better than any budget could.',
-  'pt-BR': 'Não podemos comprar liquidez nem atenção. O que podemos fazer é criar ferramentas tão boas que a comunidade construa jogos e aplicações de negócio reais. Cada caso de uso que funciona promove a Signum melhor do que qualquer orçamento.',
-  ru: 'Ликвидность и внимание нельзя купить. Зато можно сделать инструменты настолько хорошими, чтобы сообщество создавало игры и настоящие бизнес-приложения. Каждый работающий сценарий продвигает Signum лучше любого бюджета.',
-  uk: 'Ліквідність і увагу не купиш. Зате можна зробити інструменти настільки добрими, щоб спільнота створювала ігри та справжні бізнес-застосунки. Кожен робочий сценарій просуває Signum краще за будь-який бюджет.',
-  fr: 'Nous ne pouvons acheter ni liquidité ni attention. Ce que nous pouvons faire, c’est rendre les outils si bons que la communauté construise des jeux et de vraies applications métier. Chaque cas d’usage qui fonctionne fait mieux la promotion de Signum que n’importe quel budget.',
-  es: 'No podemos comprar liquidez ni atención. Lo que sí podemos es hacer herramientas tan buenas que la comunidad construya juegos y aplicaciones empresariales reales. Cada caso de uso que funciona promociona Signum mejor que cualquier presupuesto.',
+  de: 'Liquidität und Aufmerksamkeit können wir nicht kaufen. Was wir können: Werkzeuge so gut machen, dass die Community mit KI an ihrer Seite Spiele und echte Business-Anwendungen baut. Jeder funktionierende Use Case wirbt besser für Signum als jedes Budget.',
+  en: 'We cannot buy liquidity or attention. What we can do is make the tools so good that the community, with AI at its side, builds games and real business applications. Every working use case promotes Signum better than any budget could.',
+  'pt-BR': 'Não podemos comprar liquidez nem atenção. O que podemos fazer é criar ferramentas tão boas que a comunidade, com a IA ao seu lado, construa jogos e aplicações de negócio reais. Cada caso de uso que funciona promove a Signum melhor do que qualquer orçamento.',
+  ru: 'Ликвидность и внимание нельзя купить. Зато можно сделать инструменты настолько хорошими, чтобы сообщество вместе с ИИ создавало игры и настоящие бизнес-приложения. Каждый работающий сценарий продвигает Signum лучше любого бюджета.',
+  uk: 'Ліквідність і увагу не купиш. Зате можна зробити інструменти настільки добрими, щоб спільнота разом зі ШІ створювала ігри та справжні бізнес-застосунки. Кожен робочий сценарій просуває Signum краще за будь-який бюджет.',
+  fr: 'Nous ne pouvons acheter ni liquidité ni attention. Ce que nous pouvons faire, c’est rendre les outils si bons que la communauté, avec l’IA à ses côtés, construise des jeux et de vraies applications métier. Chaque cas d’usage qui fonctionne fait mieux la promotion de Signum que n’importe quel budget.',
+  es: 'No podemos comprar liquidez ni atención. Lo que sí podemos es hacer herramientas tan buenas que la comunidad, con la IA a su lado, construya juegos y aplicaciones empresariales reales. Cada caso de uso que funciona promociona Signum mejor que cualquier presupuesto.',
 }
 
 export const MARKET_NOTE: L = {

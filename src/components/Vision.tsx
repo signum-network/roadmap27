@@ -49,7 +49,7 @@ export function Vision({ lang, onJump }: { lang: Lang; onJump: (id: string) => v
 
       <Sub color="var(--blue3)">{LEVER_TITLE[lang]}</Sub>
       <p className="m-0 max-w-[68ch]" style={{ color: 'var(--dim)' }}>{LEVER_TEXT[lang]}</p>
-      <div className="mt-4 grid gap-4 md:grid-cols-3">
+      <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         {TOOLS.map((tool) => (
           <Card key={tool.id} accent="var(--blue3)" className="flex flex-col p-5">
             <h4 className="display m-0 text-[17px] font-bold" style={{ color: 'var(--blue3)' }}>{tool.title[lang]}</h4>

@@ -28,6 +28,28 @@ const node = (v: string) => ({
 /** Everything on the timeline. The order in this file does not matter; the page sorts by date. */
 export const EVENTS: RoadmapEvent[] = [
   {
+    id: 'smartc-skill', date: '2026-05-09', kind: 'achievement', area: 'dev',
+    title: {
+      de: 'SmartC-Skill für KI-Agenten',
+      en: 'SmartC skill for AI agents',
+      'pt-BR': 'Skill de SmartC para agentes de IA',
+      ru: 'SmartC-скилл для ИИ-агентов',
+      uk: 'SmartC-скіл для ШІ-агентів',
+      fr: 'Skill SmartC pour agents IA',
+      es: 'Skill de SmartC para agentes de IA',
+    },
+    text: {
+      de: 'Ein Agent Skill bringt Claude, Codex und anderen KI-Agenten bei, Signum Smart Contracts zu schreiben, zu prüfen, zu kompilieren und zu testen. Inklusive Gas-Analyse und bewährter Muster für sichere Contracts.',
+      en: 'An agent skill teaches Claude, Codex and other AI agents to write, review, compile and test Signum smart contracts. Gas analysis and proven patterns for secure contracts are included.',
+      'pt-BR': 'Uma agent skill ensina Claude, Codex e outros agentes de IA a escrever, revisar, compilar e testar smart contracts da Signum. Inclui análise de gas e padrões comprovados para contratos seguros.',
+      ru: 'Agent skill учит Claude, Codex и других ИИ-агентов писать, проверять, компилировать и тестировать смарт-контракты Signum. В комплекте анализ газа и проверенные шаблоны для безопасных контрактов.',
+      uk: 'Agent skill навчає Claude, Codex та інших ШІ-агентів писати, перевіряти, компілювати й тестувати смартконтракти Signum. У комплекті аналіз газу та перевірені шаблони для безпечних контрактів.',
+      fr: 'Un agent skill apprend à Claude, Codex et d’autres agents IA à écrire, relire, compiler et tester des smart contracts Signum. Analyse du gas et modèles éprouvés pour des contrats sûrs inclus.',
+      es: 'Un agent skill enseña a Claude, Codex y otros agentes de IA a escribir, revisar, compilar y probar smart contracts de Signum. Incluye análisis de gas y patrones probados para contratos seguros.',
+    },
+    source: { label: 'signum-smartc-skill', url: 'https://github.com/ohager/signum-smartc-skill' },
+  },
+  {
     id: 'node-396', date: '2026-01-18', kind: 'achievement', area: 'node',
     title: {
       de: 'Node 3.9.6: neues Fundament',
