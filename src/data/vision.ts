@@ -197,7 +197,7 @@ export const SHOWCASES: Showcase[] = [
   },
   {
     id: 'tracing',
-    title: { de: 'VeriDiBloc: Supply-Chain-Tracing', en: 'VeriDiBloc: supply chain tracing', 'pt-BR': 'VeriDiBloc: rastreamento da cadeia de suprimentos', ru: 'VeriDiBloc: отслеживание цепочек поставок', uk: 'VeriDiBloc: відстеження ланцюгів постачання', fr: 'VeriDiBloc : traçabilité de la chaîne d’approvisionnement', es: 'VeriDiBloc: trazabilidad de la cadena de suministro' },
+    title: { de: 'VeridiBloc: Supply-Chain-Tracing', en: 'VeridiBloc: supply chain tracing', 'pt-BR': 'VeridiBloc: rastreamento da cadeia de suprimentos', ru: 'VeridiBloc: отслеживание цепочек поставок', uk: 'VeridiBloc: відстеження ланцюгів постачання', fr: 'VeridiBloc : traçabilité de la chaîne d’approvisionnement', es: 'VeridiBloc: trazabilidad de la cadena de suministro' },
     status: { de: 'Erster Pilot ab Januar 2027', en: 'First pilot from January 2027', 'pt-BR': 'Primeiro piloto a partir de janeiro de 2027', ru: 'Первый пилот с января 2027', uk: 'Перший пілот із січня 2027', fr: 'Premier pilote dès janvier 2027', es: 'Primer piloto desde enero de 2027' },
     text: {
       de: 'Ein Signiergerät scannt Güter per RFID, QR-Code oder Barcode und schreibt die Daten zur Verifizierung in die Signum-Blockchain. So lässt sich der Weg wertvoller Güter über die gesamte Lieferkette nachvollziehen. Der erste Pilot verfolgt ab Januar Rinder. Genau bei solchen Business-Anwendungen ergibt eine Blockchain echten Sinn.',
