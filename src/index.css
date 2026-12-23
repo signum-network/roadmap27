@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════
+   NEXUS THEME — Default (dark cyberpunk)
+══════════════════════════════════════════════════════════════ */
+:root,
+[data-skin="nexus"] {
+  --bg:         #050810;
+  --bg2:        #080d1a;
+  --panel:      rgba(8,16,40,.85);
+  --border:     rgba(0,102,255,.18);
+  --border2:    rgba(0,170,255,.30);
+  --blue:       #0066ff;
+  --blue2:      #00aaff;
+  --blue3:      #60c8ff;
+  --green:      #00ffaa;
+  --mag:        #ff0055;
+  --gold:       #ffd700;
+  --amber:      #ff9500;
+  --text:       #d0e4ff;
+  --muted:      #5a7090;
+  --surface-tint: rgba(0,102,255,.05);
+  --bloom:      rgba(0,102,255,.10);
+  --grid-line:  rgba(0,102,255,.04);
+  --card-hover: 0 8px 32px rgba(0,102,255,.18);
+  --glow-b:     0 0 20px rgba(0,102,255,.35);
+  --glow-g:     0 0 16px rgba(0,255,170,.30);
+  --glow-m:     0 0 16px rgba(255,0,85,.30);
+  --glow-gold:  0 0 16px rgba(255,215,0,.30);
+  --font-display: 'Orbitron', 'Exo 2', sans-serif; /* Orbitron has no Cyrillic */
+  --font-body:    'Exo 2', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SOLARIS — Desert amber / solar heat
+══════════════════════════════════════════════════════════════ */
+[data-skin="solaris"] {
+  --bg:         #0d0906;
+  --bg2:        #1a1204;
+  --panel:      rgba(36,20,4,.88);
+  --border:     rgba(255,149,0,.20);
+  --border2:    rgba(255,200,0,.32);
+  --blue:       #ff9500;
+  --blue2:      #ffd700;
+  --blue3:      #ffe566;
+  --green:      #39d353;
+  --mag:        #ff3d6b;
+  --gold:       #ffd700;
+  --amber:      #ff9500;
+  --text:       #ffe8c0;
+  --muted:      #9a7040;
+  --surface-tint: rgba(255,149,0,.05);
+  --bloom:      rgba(255,149,0,.12);
+  --grid-line:  rgba(255,149,0,.05);
+  --card-hover: 0 8px 32px rgba(255,149,0,.18);
+  --glow-b:     0 0 20px rgba(255,149,0,.35);
+  --glow-g:     0 0 16px rgba(57,211,83,.30);
+  --glow-m:     0 0 16px rgba(255,61,107,.30);
+  --glow-gold:  0 0 24px rgba(255,215,0,.45);
+  --font-display: 'Orbitron', 'Exo 2', sans-serif; /* Orbitron has no Cyrillic */
+  --font-body:    'Exo 2', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   DAWN — Clean luminous light
+══════════════════════════════════════════════════════════════ */
+[data-skin="dawn"] {
+  --bg:         #eef2fb;
+  --bg2:        #e2e8f8;
+  --panel:      rgba(255,255,255,.94);
+  --border:     rgba(0,102,255,.14);
+  --border2:    rgba(0,102,255,.26);
+  --blue:       #0055cc;
+  --blue2:      #0066ff;
+  --blue3:      #3388ff;
+  --green:      #00956b;
+  --mag:        #cc0044;
+  --gold:       #b87000;
+  --amber:      #c06000;
+  --text:       #1a2540;
+  --muted:      #6678a0;
+  --surface-tint: rgba(0,102,255,.04);
+  --bloom:      rgba(0,102,255,.06);
+  --grid-line:  rgba(0,102,255,.06);
+  --card-hover: 0 6px 24px rgba(0,102,255,.12);
+  --glow-b:     0 2px 12px rgba(0,102,255,.18);
+  --glow-g:     0 2px 12px rgba(0,149,107,.18);
+  --glow-m:     0 2px 12px rgba(204,0,68,.18);
+  --glow-gold:  0 2px 12px rgba(184,112,0,.18);
+  --font-display: 'Orbitron', 'Exo 2', sans-serif; /* Orbitron has no Cyrillic */
+  --font-body:    'Exo 2', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TERMINAL — Classic green phosphor
+══════════════════════════════════════════════════════════════ */
+[data-skin="terminal"] {
+  --bg:         #000a00;
+  --bg2:        #001400;
+  --panel:      rgba(0,20,0,.90);
+  --border:     rgba(0,255,0,.16);
+  --border2:    rgba(0,255,0,.32);
+  --blue:       #00cc00;
+  --blue2:      #00ff00;
+  --blue3:      #66ff66;
+  --green:      #00ff00;
+  --mag:        #ff3300;
+  --gold:       #ffcc00;
+  --amber:      #ff8800;
+  --text:       #90ee90;
+  --muted:      #3a7a3a;
+  --surface-tint: rgba(0,255,0,.04);
+  --bloom:      rgba(0,255,0,.08);
+  --grid-line:  rgba(0,255,0,.05);
+  --card-hover: 0 0 20px rgba(0,255,0,.16);
+  --glow-b:     0 0 16px rgba(0,255,0,.40);
+  --glow-g:     0 0 16px rgba(0,255,0,.40);
+  --glow-m:     0 0 16px rgba(255,51,0,.35);
+  --glow-gold:  0 0 16px rgba(255,204,0,.35);
+  --font-display: 'JetBrains Mono', monospace;
+  --font-body:    'JetBrains Mono', monospace;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   AURORA — Northern lights violet-teal
+══════════════════════════════════════════════════════════════ */
+[data-skin="aurora"] {
+  --bg:         #060412;
+  --bg2:        #0c0824;
+  --panel:      rgba(14,8,36,.88);
+  --border:     rgba(140,0,255,.20);
+  --border2:    rgba(180,60,255,.32);
+  --blue:       #7700ff;
+  --blue2:      #aa44ff;
+  --blue3:      #cc88ff;
+  --green:      #00ffcc;
+  --mag:        #ff0088;
+  --gold:       #ffaa00;
+  --amber:      #ff6600;
+  --text:       #e0d0ff;
+  --muted:      #6050aa;
+  --surface-tint: rgba(140,0,255,.05);
+  --bloom:      rgba(140,0,255,.10);
+  --grid-line:  rgba(140,0,255,.05);
+  --card-hover: 0 8px 32px rgba(140,0,255,.20);
+  --glow-b:     0 0 20px rgba(140,0,255,.40);
+  --glow-g:     0 0 16px rgba(0,255,204,.32);
+  --glow-m:     0 0 16px rgba(255,0,136,.32);
+  --glow-gold:  0 0 16px rgba(255,170,0,.32);
+  --font-display: 'Orbitron', 'Exo 2', sans-serif; /* Orbitron has no Cyrillic */
+  --font-body:    'Exo 2', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   BASE STYLES
+══════════════════════════════════════════════════════════════ */
+html {
+  color-scheme: dark;
+}
+
+[data-skin="dawn"] {
+  color-scheme: light;
+}
+
+body {
+  background: var(--bg);
+  font-family: var(--font-body);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LAYOUT UTILITIES
+══════════════════════════════════════════════════════════════ */
+.banner-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+}
+
+.banner-divider {
+  display: none;
+  width: 1px;
+  background: var(--border);
+  align-self: stretch;
+}
+
+@media (min-width: 1024px) {
+  .banner-grid {
+    grid-template-columns: minmax(260px, auto) 1px 1fr 1px minmax(200px, auto);
+  }
+  .banner-divider {
+    display: block;
+  }
+}
+
+.page-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+@media (min-width: 768px) {
+  .page-layout {
+    gap: 1.25rem;
+    padding: 1.25rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .page-layout {
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   THEMED SCROLLBAR — adapts to active theme via CSS vars
+══════════════════════════════════════════════════════════════ */
+.themed-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border2) transparent;
+}
+
+.themed-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.themed-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.themed-scroll::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 3px;
+}
+
+.themed-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--blue2);
+  box-shadow: 0 0 6px var(--blue2);
+}
+
+.themed-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Not from upstream: the console's lists sit directly against their scrollbar,
+   which reads as cramped at the vendored 5px. This narrows it and the row
+   content keeps a gutter of its own, so nothing touches the bar. Kept as a
+   separate class rather than editing .themed-scroll, so re-copying index.css
+   from signum-node/web stays a copy. */
+.console-scroll::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+/* Not from upstream: the spec requires honouring reduced-motion preferences.
+   Keep this block when re-copying index.css from signum-node/web.
+
+   Scoped to :root:not([data-motion="on"]) rather than applying to everything:
+   these declarations use !important, and a person who switched motion on in
+   the app despite their system preference would otherwise be overruled —
+   the switch would be dead in exactly the case it exists for. MotionProvider
+   sets data-motion on first render, so what is left for this block is the
+   system default and the milliseconds before React mounts. */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='on']) *,
+  :root:not([data-motion='on']) *::before,
+  :root:not([data-motion='on']) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   ROADMAP: everything above is copied from signum-sandbox
+══════════════════════════════════════════════════════════════ */
+:root {
+  --dim: color-mix(in srgb, var(--muted) 45%, var(--text));
+}
+[data-skin] { --dim: color-mix(in srgb, var(--muted) 45%, var(--text)); }
+html { scroll-padding-top: 84px; scroll-padding-bottom: 84px; }
+body { margin: 0; font-size: 16px; overflow-x: clip; }
+[data-skin="dawn"] { color-scheme: light; }
+:focus-visible { outline: 2px solid var(--blue2); outline-offset: 2px; }
+button { cursor: pointer; }
+
+.display { font-family: var(--font-display); }
+.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 16px; }
+@media (min-width: 768px) { .wrap { padding-inline: 32px; } }
+
+.chain-node { transition: r .15s, opacity .2s; cursor: pointer; }
+.chain-node:hover .dot, .chain-node:focus-visible .dot { stroke: var(--text); }
+.chain-node:focus { outline: none; }
+
+/* Timeline: achievements left of the chain, challenges right. One column on phones. */
+.tl { position: relative; padding-left: 30px; }
+.tl::before {
+  content: ''; position: absolute; top: 0; bottom: 0; left: 8px; width: 2px;
+  background: linear-gradient(var(--blue2), var(--border2));
+}
+.tl-group { display: flex; flex-direction: column; gap: 14px; padding-bottom: 14px; }
+.tl-col { display: contents; }
+.tl-row { position: relative; }
+.tl-dot {
+  position: absolute; top: 20px; left: -28px; width: 14px; height: 14px;
+  background: var(--bg); border: 2px solid var(--c); box-shadow: 0 0 10px var(--c);
+}
+.tl-row[data-kind="challenge"] .tl-dot { transform: rotate(45deg); }
+.tl-month { position: relative; order: -1; margin-left: -30px; padding: 10px 0 2px; }
+.tl-month span { background: var(--bg); }
+@media (min-width: 900px) {
+  .tl { padding-left: 0; }
+  .tl::before { left: calc(50% - 1px); }
+  .tl-group { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 72px; padding-bottom: 28px; }
+  .tl-col { display: flex; flex-direction: column; gap: 14px; }
+  .tl-month { grid-column: 1 / -1; margin: 0; text-align: center; }
+  /* Dots sit just beside the chain, so both sides can share a height. */
+  .tl-row[data-kind="achievement"] .tl-dot { left: auto; right: -31px; }
+  .tl-row[data-kind="challenge"] .tl-dot { left: -31px; }
+}
+
+/* Game layer */
+.finale { margin: auto; padding: 0; max-width: min(92vw, 560px); border: 0; background: transparent; color: var(--text); overflow: visible; }
+.finale::backdrop { background: color-mix(in srgb, var(--bg) 82%, transparent); }
+.eq-bar { transform-origin: 50% 100%; transform-box: fill-box; animation: eq 0.9s ease-in-out infinite alternate; }
+@keyframes eq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+.disk-led { animation: disk-led 0.7s steps(2, jump-none) infinite; }
+@keyframes disk-led { from { opacity: 1; } to { opacity: .25; } }
+[data-motion="off"] *, [data-motion="off"] *::before, [data-motion="off"] *::after { animation: none !important; transition: none !important; }
+html[data-motion="off"] { scroll-behavior: auto; }
+html[data-motion="on"] { scroll-behavior: smooth; }
+.just-forged { animation: forged var(--motion-calm, 550ms) var(--motion-ease-out, ease-out); }
+@keyframes forged { from { transform: scale(.965); filter: brightness(1.9); } to { transform: none; filter: none; } }
