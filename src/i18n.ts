@@ -9,6 +9,17 @@ export const LANGS: { id: Lang; label: string }[] = [
   { id: 'fr', label: 'Français' },
   { id: 'es', label: 'Español' },
 ]
+
+/** The first of the browser's languages we have, matched on the primary subtag (pt-PT → pt-BR, fr-CA → fr); English otherwise. */
+export function detectLang(preferred: readonly string[] = navigator.languages?.length ? navigator.languages : [navigator.language]): Lang {
+  for (const tag of preferred) {
+    const primary = (tag ?? '').toLowerCase().split('-')[0]
+    const hit = LANGS.find((l) => l.id.toLowerCase().split('-')[0] === primary)
+    if (hit) return hit.id
+  }
+  return 'en'
+}
+
 export type L = Record<Lang, string>
 export type Area = 'node' | 'wallet' | 'dev' | 'contracts' | 'security' | 'network' | 'nft' | 'community'
 

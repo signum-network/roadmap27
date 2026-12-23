@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion, type MotionStyle } from 'framer-motion'
 import { EVENTS, type Kind, type RoadmapEvent } from './data/events'
 import { FORK_SIPS, OUTLOOK, STAGES, type OutlookItem } from './data/outlook'
-import { AREAS, LANGS, UI, type Area, type Lang } from './i18n'
+import { AREAS, LANGS, UI, detectLang, type Area, type Lang } from './i18n'
 import { THEMES, type ThemeId } from './themes'
 import { sfx, useAudio } from './audio'
 import { Finale, Toasts } from './game/Celebration'
@@ -40,7 +40,7 @@ function formatDate(e: RoadmapEvent, lang: Lang) {
 }
 
 export function App() {
-  const [lang, setLang] = useState<Lang>(() => load('signum-roadmap-lang', LANGS.map((l) => l.id), 'de'))
+  const [lang, setLang] = useState<Lang>(() => load('signum-roadmap-lang', LANGS.map((l) => l.id), detectLang()))
   const [theme, setTheme] = useState<ThemeId>(() => load('signum-roadmap-theme', THEMES.map((t) => t.id), 'nexus'))
   const [kind, setKind] = useState<Kind | 'all'>('all')
   const [area, setArea] = useState<Area | 'all'>('all')
