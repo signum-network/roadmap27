@@ -16,6 +16,7 @@ import { EXPLORE, STORY } from './music/tracks'
 import { useMusic } from './music/useMusic'
 import { ChainMap, statusColor } from './components/ChainMap'
 import { Card, Logomark, Segments, SourceLink, Tag } from './components/ui'
+import { Vision } from './components/Vision'
 
 const KIND_COLOR: Record<Kind, string> = { achievement: 'var(--green)', challenge: 'var(--mag)' }
 
@@ -150,7 +151,7 @@ export function App() {
               </span>
             </a>
             <nav className="themed-scroll order-last flex w-full gap-5 overflow-x-auto md:order-none md:w-auto">
-              {([['review', t.navReview], ['outlook', t.navOutlook], ['fork', t.navFork]] as const).map(([id, label]) => (
+              {([['review', t.navReview], ['outlook', t.navOutlook], ['fork', t.navFork], ['vision', t.navVision]] as const).map(([id, label]) => (
                 <a key={id} href={`#${id}`} className="flex min-h-[44px] flex-none items-center text-[15px] font-semibold no-underline" style={{ color: 'var(--dim)' }}>{label}</a>
               ))}
             </nav>
@@ -239,6 +240,7 @@ export function App() {
           </section>
 
           <ForkPackage lang={lang} onOpen={game.sawSip} />
+          <Vision lang={lang} onJump={jump} />
         </main>
 
         <footer style={{ borderTop: '1px solid var(--border)' }}>

@@ -35,7 +35,7 @@ export const AREAS: Record<Area, L> = {
 }
 
 const de = {
-  navReview: 'Rückblick 2026', navOutlook: 'Ausblick 2027', navFork: 'Smart Contracts 4.0',
+  navReview: 'Rückblick 2026', navOutlook: 'Ausblick 2027', navFork: 'Smart Contracts 4.0', navVision: 'Vision',
   theme: 'Theme', language: 'Sprache',
   heroTitle: 'Vom Incident zur Version 4.0',
   heroText: 'Was Signum 2026 geschafft hat, woran es hakte und was für 2027 geplant ist.',
@@ -61,7 +61,7 @@ const de = {
 export type Strings = typeof de
 
 const en: Strings = {
-  navReview: 'Review 2026', navOutlook: 'Outlook 2027', navFork: 'Smart contracts 4.0',
+  navReview: 'Review 2026', navOutlook: 'Outlook 2027', navFork: 'Smart contracts 4.0', navVision: 'Vision',
   theme: 'Theme', language: 'Language',
   heroTitle: 'From incident to version 4.0',
   heroText: 'What Signum achieved in 2026, where it got stuck, and what is planned for 2027.',
@@ -85,7 +85,7 @@ const en: Strings = {
   footer: 'As of December 22, 2026. Compiled from public sources and input from the project, plans may change.',
 }
 const ptBR: Strings = {
-  navReview: 'Retrospectiva 2026', navOutlook: 'Perspectivas 2027', navFork: 'Smart contracts 4.0',
+  navReview: 'Retrospectiva 2026', navOutlook: 'Perspectivas 2027', navFork: 'Smart contracts 4.0', navVision: 'Visão',
   theme: 'Tema', language: 'Idioma',
   heroTitle: 'Do incidente à versão 4.0',
   heroText: 'O que a Signum conquistou em 2026, onde travou e o que está planejado para 2027.',
@@ -109,7 +109,7 @@ const ptBR: Strings = {
   footer: 'Atualizado em 22 de dezembro de 2026. Compilado de fontes públicas e informações do projeto; os planos podem mudar.',
 }
 const ru: Strings = {
-  navReview: 'Итоги 2026', navOutlook: 'Планы на 2027', navFork: 'Смарт-контракты 4.0',
+  navReview: 'Итоги 2026', navOutlook: 'Планы на 2027', navFork: 'Смарт-контракты 4.0', navVision: 'Видение',
   theme: 'Тема', language: 'Язык',
   heroTitle: 'От инцидента к версии 4.0',
   heroText: 'Чего Signum добился в 2026 году, где возникли трудности и что запланировано на 2027.',
@@ -133,7 +133,7 @@ const ru: Strings = {
   footer: 'По состоянию на 22 декабря 2026 г. Собрано из открытых источников и данных проекта, планы могут измениться.',
 }
 const uk: Strings = {
-  navReview: 'Підсумки 2026', navOutlook: 'Плани на 2027', navFork: 'Смарт-контракти 4.0',
+  navReview: 'Підсумки 2026', navOutlook: 'Плани на 2027', navFork: 'Смарт-контракти 4.0', navVision: 'Бачення',
   theme: 'Тема', language: 'Мова',
   heroTitle: 'Від інциденту до версії 4.0',
   heroText: 'Чого Signum досяг у 2026 році, де виникли труднощі та що заплановано на 2027.',
@@ -157,7 +157,7 @@ const uk: Strings = {
   footer: 'Станом на 22 грудня 2026 р. Зібрано з відкритих джерел і даних проєкту, плани можуть змінитися.',
 }
 const fr: Strings = {
-  navReview: 'Bilan 2026', navOutlook: 'Perspectives 2027', navFork: 'Smart contracts 4.0',
+  navReview: 'Bilan 2026', navOutlook: 'Perspectives 2027', navFork: 'Smart contracts 4.0', navVision: 'Vision',
   theme: 'Thème', language: 'Langue',
   heroTitle: 'De l’incident à la version 4.0',
   heroText: 'Ce que Signum a accompli en 2026, où ça a coincé et ce qui est prévu pour 2027.',
@@ -181,7 +181,7 @@ const fr: Strings = {
   footer: 'État au 22 décembre 2026. Compilé à partir de sources publiques et d’informations du projet, les plans peuvent changer.',
 }
 const es: Strings = {
-  navReview: 'Balance 2026', navOutlook: 'Perspectivas 2027', navFork: 'Smart contracts 4.0',
+  navReview: 'Balance 2026', navOutlook: 'Perspectivas 2027', navFork: 'Smart contracts 4.0', navVision: 'Visión',
   theme: 'Tema', language: 'Idioma',
   heroTitle: 'Del incidente a la versión 4.0',
   heroText: 'Lo que Signum logró en 2026, dónde se atascó y qué está previsto para 2027.',
